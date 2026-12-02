@@ -2,143 +2,11 @@
     "matchScheduleMap": [
         {
             "scheduleAdWrapper": {
-                "date": "TUE, DEC 01 2026",
-                "matchScheduleList": [
-                    {
-                        "seriesName": "Bangladesh tour of South Africa, 2026",
-                        "matchInfo": [
-                            {
-                                "matchId": 147972,
-                                "seriesId": 11606,
-                                "matchDesc": "1st ODI",
-                                "matchFormat": "ODI",
-                                "startDate": "1796112000000",
-                                "endDate": "1796169599000",
-                                "team1": {
-                                    "teamId": 11,
-                                    "teamName": "South Africa",
-                                    "teamSName": "RSA",
-                                    "isFullMember": true,
-                                    "imageId": 776287
-                                },
-                                "team2": {
-                                    "teamId": 6,
-                                    "teamName": "Bangladesh",
-                                    "teamSName": "BAN",
-                                    "isFullMember": true,
-                                    "imageId": 776210
-                                },
-                                "venueInfo": {
-                                    "ground": "Buffalo Park",
-                                    "city": "East London",
-                                    "country": "South Africa",
-                                    "timezone": "+02:00"
-                                },
-                                "isLiveStreamEnabled": true
-                            }
-                        ],
-                        "seriesId": 11606,
-                        "seriesCategory": "International",
-                        "isLiveStreamEnabled": true
-                    }
-                ],
-                "longDate": "1796083200000"
-            },
-            "category_type": "international"
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
-        },
-        {
-            "scheduleAdWrapper": {
-                "date": "WED, DEC 02 2026",
-                "matchScheduleList": [
-                    {
-                        "seriesName": "England tour of Australia, 2026",
-                        "matchInfo": [
-                            {
-                                "matchId": 151374,
-                                "seriesId": 11876,
-                                "matchDesc": "5th T20I",
-                                "matchFormat": "T20",
-                                "startDate": "1796199300000",
-                                "endDate": "1796255999000",
-                                "team1": {
-                                    "teamId": 4,
-                                    "teamName": "Australia",
-                                    "teamSName": "AUS",
-                                    "isFullMember": true,
-                                    "imageId": 776202
-                                },
-                                "team2": {
-                                    "teamId": 9,
-                                    "teamName": "England",
-                                    "teamSName": "ENG",
-                                    "isFullMember": true,
-                                    "imageId": 776237
-                                },
-                                "venueInfo": {
-                                    "ground": "Manuka Oval",
-                                    "city": "Canberra",
-                                    "country": "Australia",
-                                    "timezone": "+11:00"
-                                },
-                                "isLiveStreamEnabled": true
-                            }
-                        ],
-                        "seriesId": 11876,
-                        "seriesCategory": "International",
-                        "isLiveStreamEnabled": true
-                    }
-                ],
-                "longDate": "1796169600000"
-            },
-            "category_type": "international"
-        },
-        {
-            "scheduleAdWrapper": {
                 "date": "FRI, DEC 04 2026",
                 "matchScheduleList": [
                     {
                         "seriesName": "ICC Cricket World Cup Qualifier Play-off 2026",
                         "matchInfo": [
-                            {
-                                "matchId": 178220,
-                                "seriesId": 13453,
-                                "matchDesc": "1st Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796357700000",
-                                "endDate": "1796428799000",
-                                "team1": {
-                                    "teamId": 72,
-                                    "teamName": "Nepal",
-                                    "teamSName": "NEP",
-                                    "imageId": 776331
-                                },
-                                "team2": {
-                                    "teamId": 527,
-                                    "teamName": "Italy",
-                                    "teamSName": "ITA",
-                                    "imageId": 776295
-                                },
-                                "venueInfo": {
-                                    "ground": "Tribhuvan University International Cricket Ground",
-                                    "city": "Kirtipur",
-                                    "country": "Nepal",
-                                    "timezone": "+05:45"
-                                }
-                            },
                             {
                                 "matchId": 178227,
                                 "seriesId": 13453,
@@ -161,6 +29,32 @@
                                 "venueInfo": {
                                     "ground": "Mulpani Cricket Ground",
                                     "city": "Kathmandu",
+                                    "country": "Nepal",
+                                    "timezone": "+05:45"
+                                }
+                            },
+                            {
+                                "matchId": 178220,
+                                "seriesId": 13453,
+                                "matchDesc": "1st Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796357700000",
+                                "endDate": "1796428799000",
+                                "team1": {
+                                    "teamId": 72,
+                                    "teamName": "Nepal",
+                                    "teamSName": "NEP",
+                                    "imageId": 776331
+                                },
+                                "team2": {
+                                    "teamId": 527,
+                                    "teamName": "Italy",
+                                    "teamSName": "ITA",
+                                    "imageId": 776295
+                                },
+                                "venueInfo": {
+                                    "ground": "Tribhuvan University International Cricket Ground",
+                                    "city": "Kirtipur",
                                     "country": "Nepal",
                                     "timezone": "+05:45"
                                 }
@@ -210,6 +104,20 @@
                 "longDate": "1796342400000"
             },
             "category_type": "international"
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
         },
         {
             "scheduleAdWrapper": {
@@ -287,32 +195,6 @@
                         "seriesName": "ICC Cricket World Cup Qualifier Play-off 2026",
                         "matchInfo": [
                             {
-                                "matchId": 178250,
-                                "seriesId": 13453,
-                                "matchDesc": "5th Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796530500000",
-                                "endDate": "1796601599000",
-                                "team1": {
-                                    "teamId": 72,
-                                    "teamName": "Nepal",
-                                    "teamSName": "NEP",
-                                    "imageId": 776331
-                                },
-                                "team2": {
-                                    "teamId": 44,
-                                    "teamName": "Uganda",
-                                    "teamSName": "UGA",
-                                    "imageId": 776233
-                                },
-                                "venueInfo": {
-                                    "ground": "Tribhuvan University International Cricket Ground",
-                                    "city": "Kirtipur",
-                                    "country": "Nepal",
-                                    "timezone": "+05:45"
-                                }
-                            },
-                            {
                                 "matchId": 178260,
                                 "seriesId": 13453,
                                 "matchDesc": "6th Match",
@@ -337,6 +219,32 @@
                                     "country": "Nepal",
                                     "timezone": "+05:45"
                                 }
+                            },
+                            {
+                                "matchId": 178250,
+                                "seriesId": 13453,
+                                "matchDesc": "5th Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796530500000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 72,
+                                    "teamName": "Nepal",
+                                    "teamSName": "NEP",
+                                    "imageId": 776331
+                                },
+                                "team2": {
+                                    "teamId": 44,
+                                    "teamName": "Uganda",
+                                    "teamSName": "UGA",
+                                    "imageId": 776233
+                                },
+                                "venueInfo": {
+                                    "ground": "Tribhuvan University International Cricket Ground",
+                                    "city": "Kirtipur",
+                                    "country": "Nepal",
+                                    "timezone": "+05:45"
+                                }
                             }
                         ],
                         "seriesId": 13453,
@@ -349,249 +257,320 @@
         },
         {
             "scheduleAdWrapper": {
-                "date": "TUE, DEC 01 2026",
+                "date": "MON, DEC 07 2026",
                 "matchScheduleList": [
                     {
-                        "seriesName": "International League T20 2026",
+                        "seriesName": "ICC Cricket World Cup Qualifier Play-off 2026",
                         "matchInfo": [
                             {
-                                "matchId": 175330,
-                                "seriesId": 12037,
-                                "matchDesc": "14th Match",
+                                "matchId": 178261,
+                                "seriesId": 13453,
+                                "matchDesc": "7th Match",
                                 "matchFormat": "T20",
-                                "startDate": "1796135400000",
-                                "endDate": "1796169599000",
+                                "startDate": "1796616900000",
+                                "endDate": "1796687999000",
                                 "team1": {
-                                    "teamId": 1312,
-                                    "teamName": "Sharjah Warriorz",
-                                    "teamSName": "SW",
-                                    "imageId": 825010
+                                    "teamId": 298,
+                                    "teamName": "Kuwait",
+                                    "teamSName": "KUW",
+                                    "imageId": 776312
                                 },
                                 "team2": {
-                                    "teamId": 1319,
-                                    "teamName": "Gulf Giants",
-                                    "teamSName": "GG",
-                                    "imageId": 825009
+                                    "teamId": 303,
+                                    "teamName": "Jersey",
+                                    "teamSName": "JER",
+                                    "imageId": 776300
                                 },
                                 "venueInfo": {
-                                    "ground": "Sharjah Cricket Stadium",
-                                    "city": "Sharjah",
-                                    "country": "United Arab Emirates",
-                                    "timezone": "+04:00"
+                                    "ground": "Tribhuvan University International Cricket Ground",
+                                    "city": "Kirtipur",
+                                    "country": "Nepal",
+                                    "timezone": "+05:45"
+                                }
+                            },
+                            {
+                                "matchId": 178271,
+                                "seriesId": 13453,
+                                "matchDesc": "8th Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796616900000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 26,
+                                    "teamName": "Canada",
+                                    "teamSName": "CAN",
+                                    "imageId": 776227
+                                },
+                                "team2": {
+                                    "teamId": 7,
+                                    "teamName": "United Arab Emirates",
+                                    "teamSName": "UAE",
+                                    "imageId": 776242
+                                },
+                                "venueInfo": {
+                                    "ground": "Mulpani Cricket Ground",
+                                    "city": "Kathmandu",
+                                    "country": "Nepal",
+                                    "timezone": "+05:45"
+                                }
+                            }
+                        ],
+                        "seriesId": 13453,
+                        "seriesCategory": "International"
+                    },
+                    {
+                        "seriesName": "Bangladesh tour of South Africa, 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 148001,
+                                "seriesId": 11606,
+                                "matchDesc": "3rd ODI",
+                                "matchFormat": "ODI",
+                                "startDate": "1796643000000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 11,
+                                    "teamName": "South Africa",
+                                    "teamSName": "RSA",
+                                    "isFullMember": true,
+                                    "imageId": 776287
+                                },
+                                "team2": {
+                                    "teamId": 6,
+                                    "teamName": "Bangladesh",
+                                    "teamSName": "BAN",
+                                    "isFullMember": true,
+                                    "imageId": 776210
+                                },
+                                "venueInfo": {
+                                    "ground": "Newlands",
+                                    "city": "Cape Town",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
                                 },
                                 "isLiveStreamEnabled": true
                             }
                         ],
-                        "seriesId": 12037,
-                        "seriesCategory": "League",
+                        "seriesId": 11606,
+                        "seriesCategory": "International",
                         "isLiveStreamEnabled": true
                     }
                 ],
-                "longDate": "1796083200000"
+                "longDate": "1796601600000"
             },
-            "category_type": "league"
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
+            "category_type": "international"
         },
         {
             "scheduleAdWrapper": {
-                "date": "WED, DEC 02 2026",
+                "date": "WED, DEC 09 2026",
                 "matchScheduleList": [
                     {
-                        "seriesName": "Syed Mushtaq Ali Trophy Elite 2026",
+                        "seriesName": "New Zealand tour of Australia, 2026-27",
                         "matchInfo": [
                             {
-                                "matchId": 165370,
-                                "seriesId": 12420,
-                                "matchDesc": "5th Match, Super League, Group A",
-                                "matchFormat": "T20",
-                                "startDate": "1796189400000",
-                                "endDate": "1796255999000",
+                                "matchId": 151217,
+                                "seriesId": 11858,
+                                "matchDesc": "1st Test, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796782800000",
+                                "endDate": "1797206399000",
                                 "team1": {
-                                    "teamId": 170,
-                                    "teamName": "Baroda",
-                                    "teamSName": "BRD",
-                                    "imageId": 172238
+                                    "teamId": 4,
+                                    "teamName": "Australia",
+                                    "teamSName": "AUS",
+                                    "isFullMember": true,
+                                    "imageId": 776202
                                 },
                                 "team2": {
-                                    "teamId": 244,
-                                    "teamName": "Kerala",
-                                    "teamSName": "KER",
-                                    "imageId": 172297
+                                    "teamId": 13,
+                                    "teamName": "New Zealand",
+                                    "teamSName": "NZ",
+                                    "isFullMember": true,
+                                    "imageId": 776333
                                 },
                                 "venueInfo": {
-                                    "ground": "Vidarbha Cricket Association Ground, Civil Lines",
-                                    "city": "Nagpur",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
-                            },
-                            {
-                                "matchId": 165371,
-                                "seriesId": 12420,
-                                "matchDesc": "6th Match, Super League, Group B",
-                                "matchFormat": "T20",
-                                "startDate": "1796189400000",
-                                "endDate": "1796255999000",
-                                "team1": {
-                                    "teamId": 171,
-                                    "teamName": "Rajasthan",
-                                    "teamSName": "RAJ",
-                                    "imageId": 172239
+                                    "ground": "Perth Stadium",
+                                    "city": "Perth",
+                                    "country": "Australia",
+                                    "timezone": "+08:00"
                                 },
-                                "team2": {
-                                    "teamId": 241,
-                                    "teamName": "Andhra",
-                                    "teamSName": "AP",
-                                    "imageId": 172294
-                                },
-                                "venueInfo": {
-                                    "ground": "Vidarbha Cricket Association Stadium, Jamtha",
-                                    "city": "Nagpur",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
-                            },
-                            {
-                                "matchId": 165381,
-                                "seriesId": 12420,
-                                "matchDesc": "7th Match, Super League, Group A",
-                                "matchFormat": "T20",
-                                "startDate": "1796209200000",
-                                "endDate": "1796255999000",
-                                "team1": {
-                                    "teamId": 81,
-                                    "teamName": "Delhi",
-                                    "teamSName": "DEL",
-                                    "imageId": 172175
-                                },
-                                "team2": {
-                                    "teamId": 248,
-                                    "teamName": "Vidarbha",
-                                    "teamSName": "VID",
-                                    "imageId": 172301
-                                },
-                                "venueInfo": {
-                                    "ground": "Vidarbha Cricket Association Ground, Civil Lines",
-                                    "city": "Nagpur",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
-                            },
-                            {
-                                "matchId": 165391,
-                                "seriesId": 12420,
-                                "matchDesc": "8th Match, Super League, Group B",
-                                "matchFormat": "T20",
-                                "startDate": "1796209200000",
-                                "endDate": "1796255999000",
-                                "team1": {
-                                    "teamId": 245,
-                                    "teamName": "Punjab",
-                                    "teamSName": "PUN",
-                                    "imageId": 172298
-                                },
-                                "team2": {
-                                    "teamId": 95,
-                                    "teamName": "Mumbai",
-                                    "teamSName": "MUM",
-                                    "imageId": 172187
-                                },
-                                "venueInfo": {
-                                    "ground": "Vidarbha Cricket Association Stadium, Jamtha",
-                                    "city": "Nagpur",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
+                                "isLiveStreamEnabled": true
                             }
                         ],
-                        "seriesId": 12420,
-                        "seriesHomeCountry": 2,
-                        "seriesCategory": "League"
+                        "seriesId": 11858,
+                        "seriesCategory": "International",
+                        "isLiveStreamEnabled": true
                     },
                     {
-                        "seriesName": "International League T20 2026",
+                        "seriesName": "ICC Cricket World Cup Qualifier Play-off 2026",
                         "matchInfo": [
                             {
-                                "matchId": 175340,
-                                "seriesId": 12037,
-                                "matchDesc": "15th Match",
+                                "matchId": 178283,
+                                "seriesId": 13453,
+                                "matchDesc": "10th Match",
                                 "matchFormat": "T20",
-                                "startDate": "1796205600000",
-                                "endDate": "1796255999000",
+                                "startDate": "1796789700000",
+                                "endDate": "1796860799000",
                                 "team1": {
-                                    "teamId": 1300,
-                                    "teamName": "Abu Dhabi Knight Riders",
-                                    "teamSName": "ADKR",
-                                    "imageId": 825011
+                                    "teamId": 303,
+                                    "teamName": "Jersey",
+                                    "teamSName": "JER",
+                                    "imageId": 776300
                                 },
                                 "team2": {
-                                    "teamId": 1326,
-                                    "teamName": "Desert Vipers",
-                                    "teamSName": "DV",
-                                    "imageId": 824994
+                                    "teamId": 44,
+                                    "teamName": "Uganda",
+                                    "teamSName": "UGA",
+                                    "imageId": 776233
                                 },
                                 "venueInfo": {
-                                    "ground": "Zayed Cricket Stadium",
-                                    "city": "Abu Dhabi",
-                                    "country": "United Arab Emirates",
-                                    "timezone": "+04:00"
-                                },
-                                "isLiveStreamEnabled": true
+                                    "ground": "Mulpani Cricket Ground",
+                                    "city": "Kathmandu",
+                                    "country": "Nepal",
+                                    "timezone": "+05:45"
+                                }
                             },
                             {
-                                "matchId": 175350,
-                                "seriesId": 12037,
-                                "matchDesc": "16th Match",
+                                "matchId": 178280,
+                                "seriesId": 13453,
+                                "matchDesc": "9th Match",
                                 "matchFormat": "T20",
-                                "startDate": "1796221800000",
-                                "endDate": "1796255999000",
+                                "startDate": "1796789700000",
+                                "endDate": "1796860799000",
                                 "team1": {
-                                    "teamId": 1298,
-                                    "teamName": "Dubai Capitals",
-                                    "teamSName": "DCP",
-                                    "imageId": 831136
+                                    "teamId": 26,
+                                    "teamName": "Canada",
+                                    "teamSName": "CAN",
+                                    "imageId": 776227
                                 },
                                 "team2": {
-                                    "teamId": 1307,
-                                    "teamName": "MI Emirates",
-                                    "teamSName": "MIE",
-                                    "imageId": 824995
+                                    "teamId": 527,
+                                    "teamName": "Italy",
+                                    "teamSName": "ITA",
+                                    "imageId": 776295
                                 },
                                 "venueInfo": {
-                                    "ground": "Dubai International Cricket Stadium",
-                                    "city": "Dubai",
-                                    "country": "United Arab Emirates",
-                                    "timezone": "+04:00"
+                                    "ground": "Tribhuvan University International Cricket Ground",
+                                    "city": "Kirtipur",
+                                    "country": "Nepal",
+                                    "timezone": "+05:45"
+                                }
+                            }
+                        ],
+                        "seriesId": 13453,
+                        "seriesCategory": "International"
+                    },
+                    {
+                        "seriesName": "England tour of South Africa, 2026-27",
+                        "matchInfo": [
+                            {
+                                "matchId": 176459,
+                                "seriesId": 11612,
+                                "matchDesc": "2 Days Warm-Up Match, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796801400000",
+                                "endDate": "1797033599000",
+                                "team1": {
+                                    "teamId": 267,
+                                    "teamName": "Cricket South Africa Invitation XI",
+                                    "teamSName": "CSA Inv XI",
+                                    "imageId": 776294
+                                },
+                                "team2": {
+                                    "teamId": 9,
+                                    "teamName": "England",
+                                    "teamSName": "ENG",
+                                    "isFullMember": true,
+                                    "imageId": 776237
+                                },
+                                "venueInfo": {
+                                    "ground": "Kingsmead",
+                                    "city": "Durban",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
                                 },
                                 "isLiveStreamEnabled": true
                             }
                         ],
-                        "seriesId": 12037,
-                        "seriesCategory": "League",
+                        "seriesId": 11612,
+                        "seriesCategory": "International",
                         "isLiveStreamEnabled": true
+                    },
+                    {
+                        "seriesName": "Uzbekistan tour of Singapore, 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 179674,
+                                "seriesId": 13614,
+                                "matchDesc": "1st T20I",
+                                "matchFormat": "T20",
+                                "startDate": "1796810400000",
+                                "endDate": "1796860799000",
+                                "team1": {
+                                    "teamId": 190,
+                                    "teamName": "Singapore",
+                                    "teamSName": "SIN",
+                                    "imageId": 776275
+                                },
+                                "team2": {
+                                    "teamId": 3433,
+                                    "teamName": "Uzbekistan",
+                                    "teamSName": "UZ",
+                                    "imageId": 1011873
+                                },
+                                "venueInfo": {
+                                    "ground": "Singapore National Cricket Ground",
+                                    "city": "Singapore",
+                                    "country": "Singapore",
+                                    "timezone": "+08:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13614,
+                        "seriesCategory": "International"
                     }
                 ],
-                "longDate": "1796169600000"
+                "longDate": "1796774400000"
             },
-            "category_type": "league"
+            "category_type": "international"
         },
         {
             "scheduleAdWrapper": {
                 "date": "THU, DEC 03 2026",
                 "matchScheduleList": [
+                    {
+                        "seriesName": "Super 90 League 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 179479,
+                                "seriesId": 13607,
+                                "matchDesc": "1st Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796295600000",
+                                "endDate": "1796342399000",
+                                "team1": {
+                                    "teamId": 3974,
+                                    "teamName": "Punjab Titans",
+                                    "teamSName": "PT",
+                                    "imageId": 1136249
+                                },
+                                "team2": {
+                                    "teamId": 3963,
+                                    "teamName": "Delhi Royals",
+                                    "teamSName": "DR",
+                                    "imageId": 1136250
+                                },
+                                "venueInfo": {
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13607,
+                        "seriesCategory": "Domestic"
+                    },
                     {
                         "seriesName": "International League T20 2026",
                         "matchInfo": [
@@ -633,38 +612,26 @@
             "category_type": "league"
         },
         {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
+        },
+        {
             "scheduleAdWrapper": {
                 "date": "FRI, DEC 04 2026",
                 "matchScheduleList": [
                     {
                         "seriesName": "Syed Mushtaq Ali Trophy Elite 2026",
                         "matchInfo": [
-                            {
-                                "matchId": 165401,
-                                "seriesId": 12420,
-                                "matchDesc": "9th Match, Super League, Group B",
-                                "matchFormat": "T20",
-                                "startDate": "1796362200000",
-                                "endDate": "1796428799000",
-                                "team1": {
-                                    "teamId": 245,
-                                    "teamName": "Punjab",
-                                    "teamSName": "PUN",
-                                    "imageId": 172298
-                                },
-                                "team2": {
-                                    "teamId": 241,
-                                    "teamName": "Andhra",
-                                    "teamSName": "AP",
-                                    "imageId": 172294
-                                },
-                                "venueInfo": {
-                                    "ground": "Vidarbha Cricket Association Ground, Civil Lines",
-                                    "city": "Nagpur",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
-                            },
                             {
                                 "matchId": 165411,
                                 "seriesId": 12420,
@@ -692,23 +659,23 @@
                                 }
                             },
                             {
-                                "matchId": 165421,
+                                "matchId": 165401,
                                 "seriesId": 12420,
-                                "matchDesc": "11th Match, Super League, Group B",
+                                "matchDesc": "9th Match, Super League, Group B",
                                 "matchFormat": "T20",
-                                "startDate": "1796382000000",
+                                "startDate": "1796362200000",
                                 "endDate": "1796428799000",
                                 "team1": {
-                                    "teamId": 171,
-                                    "teamName": "Rajasthan",
-                                    "teamSName": "RAJ",
-                                    "imageId": 172239
+                                    "teamId": 245,
+                                    "teamName": "Punjab",
+                                    "teamSName": "PUN",
+                                    "imageId": 172298
                                 },
                                 "team2": {
-                                    "teamId": 95,
-                                    "teamName": "Mumbai",
-                                    "teamSName": "MUM",
-                                    "imageId": 172187
+                                    "teamId": 241,
+                                    "teamName": "Andhra",
+                                    "teamSName": "AP",
+                                    "imageId": 172294
                                 },
                                 "venueInfo": {
                                     "ground": "Vidarbha Cricket Association Ground, Civil Lines",
@@ -742,11 +709,96 @@
                                     "country": "India",
                                     "timezone": "+05:30"
                                 }
+                            },
+                            {
+                                "matchId": 165421,
+                                "seriesId": 12420,
+                                "matchDesc": "11th Match, Super League, Group B",
+                                "matchFormat": "T20",
+                                "startDate": "1796382000000",
+                                "endDate": "1796428799000",
+                                "team1": {
+                                    "teamId": 171,
+                                    "teamName": "Rajasthan",
+                                    "teamSName": "RAJ",
+                                    "imageId": 172239
+                                },
+                                "team2": {
+                                    "teamId": 95,
+                                    "teamName": "Mumbai",
+                                    "teamSName": "MUM",
+                                    "imageId": 172187
+                                },
+                                "venueInfo": {
+                                    "ground": "Vidarbha Cricket Association Ground, Civil Lines",
+                                    "city": "Nagpur",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
                             }
                         ],
                         "seriesId": 12420,
                         "seriesHomeCountry": 2,
                         "seriesCategory": "League"
+                    },
+                    {
+                        "seriesName": "Super 90 League 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 179487,
+                                "seriesId": 13607,
+                                "matchDesc": "2nd Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796371200000",
+                                "endDate": "1796428799000",
+                                "team1": {
+                                    "teamId": 3996,
+                                    "teamName": "Nairobi Lions",
+                                    "teamSName": "NL",
+                                    "imageId": 1136247
+                                },
+                                "team2": {
+                                    "teamId": 4007,
+                                    "teamName": "London Giants",
+                                    "teamSName": "LG",
+                                    "imageId": 1136246
+                                },
+                                "venueInfo": {
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
+                                }
+                            },
+                            {
+                                "matchId": 179498,
+                                "seriesId": 13607,
+                                "matchDesc": "3rd Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796382000000",
+                                "endDate": "1796428799000",
+                                "team1": {
+                                    "teamId": 4029,
+                                    "teamName": "Haryana Warriors",
+                                    "teamSName": "HW",
+                                    "imageId": 1136244
+                                },
+                                "team2": {
+                                    "teamId": 3963,
+                                    "teamName": "Delhi Royals",
+                                    "teamSName": "DR",
+                                    "imageId": 1136250
+                                },
+                                "venueInfo": {
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13607,
+                        "seriesCategory": "Domestic"
                     },
                     {
                         "seriesName": "International League T20 2026",
@@ -793,6 +845,65 @@
                 "date": "SAT, DEC 05 2026",
                 "matchScheduleList": [
                     {
+                        "seriesName": "Super 90 League 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 179501,
+                                "seriesId": 13607,
+                                "matchDesc": "4th Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796457600000",
+                                "endDate": "1796515199000",
+                                "team1": {
+                                    "teamId": 4007,
+                                    "teamName": "London Giants",
+                                    "teamSName": "LG",
+                                    "imageId": 1136246
+                                },
+                                "team2": {
+                                    "teamId": 4018,
+                                    "teamName": "Eldoret Tigers",
+                                    "teamSName": "ET",
+                                    "imageId": 1136245
+                                },
+                                "venueInfo": {
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
+                                }
+                            },
+                            {
+                                "matchId": 179510,
+                                "seriesId": 13607,
+                                "matchDesc": "5th Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796468400000",
+                                "endDate": "1796515199000",
+                                "team1": {
+                                    "teamId": 3985,
+                                    "teamName": "Meru Thunders",
+                                    "teamSName": "MT",
+                                    "imageId": 1136248
+                                },
+                                "team2": {
+                                    "teamId": 3974,
+                                    "teamName": "Punjab Titans",
+                                    "teamSName": "PT",
+                                    "imageId": 1136249
+                                },
+                                "venueInfo": {
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13607,
+                        "seriesCategory": "Domestic"
+                    },
+                    {
                         "seriesName": "International League T20 2026",
                         "matchInfo": [
                             {
@@ -834,238 +945,270 @@
         },
         {
             "scheduleAdWrapper": {
-                "date": "TUE, DEC 01 2026",
+                "date": "SUN, DEC 06 2026",
                 "matchScheduleList": [
                     {
-                        "seriesName": "England Lions tour of South Africa, 2026",
+                        "seriesName": "Super 90 League 2026",
                         "matchInfo": [
                             {
-                                "matchId": 178113,
-                                "seriesId": 13441,
-                                "matchDesc": "1st Unofficial ODI",
-                                "matchFormat": "ODI",
-                                "startDate": "1796112000000",
-                                "endDate": "1796169599000",
+                                "matchId": 179512,
+                                "seriesId": 13607,
+                                "matchDesc": "6th Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796544000000",
+                                "endDate": "1796601599000",
                                 "team1": {
-                                    "teamId": 268,
-                                    "teamName": "South Africa A",
-                                    "teamSName": "RSAA",
-                                    "imageId": 776296
+                                    "teamId": 4007,
+                                    "teamName": "London Giants",
+                                    "teamSName": "LG",
+                                    "imageId": 1136246
                                 },
                                 "team2": {
-                                    "teamId": 42,
-                                    "teamName": "England Lions",
-                                    "teamSName": "ENGA",
-                                    "imageId": 776239
+                                    "teamId": 3985,
+                                    "teamName": "Meru Thunders",
+                                    "teamSName": "MT",
+                                    "imageId": 1136248
                                 },
                                 "venueInfo": {
-                                    "ground": "City Oval",
-                                    "city": "Pietermaritzburg",
-                                    "country": "South Africa",
-                                    "timezone": "+02:00"
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
+                                }
+                            },
+                            {
+                                "matchId": 179523,
+                                "seriesId": 13607,
+                                "matchDesc": "7th Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796554800000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 3996,
+                                    "teamName": "Nairobi Lions",
+                                    "teamSName": "NL",
+                                    "imageId": 1136247
+                                },
+                                "team2": {
+                                    "teamId": 4029,
+                                    "teamName": "Haryana Warriors",
+                                    "teamSName": "HW",
+                                    "imageId": 1136244
+                                },
+                                "venueInfo": {
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
                                 }
                             }
                         ],
-                        "seriesId": 13441,
+                        "seriesId": 13607,
                         "seriesCategory": "Domestic"
                     },
                     {
-                        "seriesName": "Indian Softball Cricket League 2026",
+                        "seriesName": "International League T20 2026",
                         "matchInfo": [
                             {
-                                "matchId": 178643,
-                                "seriesId": 13593,
-                                "matchDesc": "24th Match, Group B",
+                                "matchId": 175380,
+                                "seriesId": 12037,
+                                "matchDesc": "20th match",
                                 "matchFormat": "T20",
-                                "startDate": "1796131800000",
-                                "endDate": "1796169599000",
+                                "startDate": "1796551200000",
+                                "endDate": "1796601599000",
                                 "team1": {
-                                    "teamId": 3703,
-                                    "teamName": "Bihar Rising",
-                                    "teamSName": "BHR",
-                                    "imageId": 1132993
+                                    "teamId": 1307,
+                                    "teamName": "MI Emirates",
+                                    "teamSName": "MIE",
+                                    "imageId": 824995
                                 },
                                 "team2": {
-                                    "teamId": 3763,
-                                    "teamName": "Chandigarh Royal Strikers",
-                                    "teamSName": "CRS",
-                                    "imageId": 1132986
+                                    "teamId": 1312,
+                                    "teamName": "Sharjah Warriorz",
+                                    "teamSName": "SW",
+                                    "imageId": 825010
                                 },
                                 "venueInfo": {
-                                    "ground": "Acharya Stadium",
-                                    "city": "Bengaluru",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
+                                    "ground": "Zayed Cricket Stadium",
+                                    "city": "Abu Dhabi",
+                                    "country": "United Arab Emirates",
+                                    "timezone": "+04:00"
+                                },
+                                "isLiveStreamEnabled": true
                             },
                             {
-                                "matchId": 178653,
-                                "seriesId": 13593,
-                                "matchDesc": "25th Match, Group B",
+                                "matchId": 175390,
+                                "seriesId": 12037,
+                                "matchDesc": "21st Match",
                                 "matchFormat": "T20",
-                                "startDate": "1796139000000",
-                                "endDate": "1796169599000",
+                                "startDate": "1796567400000",
+                                "endDate": "1796601599000",
                                 "team1": {
-                                    "teamId": 3733,
-                                    "teamName": "Andaman Admirals",
-                                    "teamSName": "AMA",
-                                    "imageId": 1132989
+                                    "teamId": 1298,
+                                    "teamName": "Dubai Capitals",
+                                    "teamSName": "DCP",
+                                    "imageId": 831136
                                 },
                                 "team2": {
-                                    "teamId": 3723,
-                                    "teamName": "Telangana Singhams",
-                                    "teamSName": "TGS",
-                                    "imageId": 1132990
+                                    "teamId": 1326,
+                                    "teamName": "Desert Vipers",
+                                    "teamSName": "DV",
+                                    "imageId": 824994
                                 },
                                 "venueInfo": {
-                                    "ground": "Acharya Stadium",
-                                    "city": "Bengaluru",
+                                    "ground": "Dubai International Cricket Stadium",
+                                    "city": "Dubai",
+                                    "country": "United Arab Emirates",
+                                    "timezone": "+04:00"
+                                },
+                                "isLiveStreamEnabled": true
+                            }
+                        ],
+                        "seriesId": 12037,
+                        "seriesCategory": "League",
+                        "isLiveStreamEnabled": true
+                    },
+                    {
+                        "seriesName": "Syed Mushtaq Ali Trophy Elite 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 165433,
+                                "seriesId": 12420,
+                                "matchDesc": "Final",
+                                "matchFormat": "T20",
+                                "startDate": "1796554800000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 106,
+                                    "teamName": "TBC",
+                                    "teamSName": "TBC",
+                                    "imageId": 172198
+                                },
+                                "team2": {
+                                    "teamId": 106,
+                                    "teamName": "TBC",
+                                    "teamSName": "TBC",
+                                    "imageId": 172198
+                                },
+                                "venueInfo": {
+                                    "ground": "Vidarbha Cricket Association Stadium, Jamtha",
+                                    "city": "Nagpur",
                                     "country": "India",
                                     "timezone": "+05:30"
                                 }
                             }
                         ],
-                        "seriesId": 13593,
-                        "seriesCategory": "Domestic"
+                        "seriesId": 12420,
+                        "seriesHomeCountry": 2,
+                        "seriesCategory": "League"
                     }
                 ],
-                "longDate": "1796083200000"
+                "longDate": "1796515200000"
             },
-            "category_type": "domestic"
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
+            "category_type": "league"
         },
         {
             "scheduleAdWrapper": {
-                "date": "WED, DEC 02 2026",
+                "date": "MON, DEC 07 2026",
                 "matchScheduleList": [
                     {
-                        "seriesName": "Indian Softball Cricket League 2026",
+                        "seriesName": "Super 90 League 2026",
                         "matchInfo": [
                             {
-                                "matchId": 178661,
-                                "seriesId": 13593,
-                                "matchDesc": "26th Match, Group B",
+                                "matchId": 179531,
+                                "seriesId": 13607,
+                                "matchDesc": "8th Match",
                                 "matchFormat": "T20",
-                                "startDate": "1796203800000",
-                                "endDate": "1796255999000",
+                                "startDate": "1796630400000",
+                                "endDate": "1796687999000",
                                 "team1": {
-                                    "teamId": 3703,
-                                    "teamName": "Bihar Rising",
-                                    "teamSName": "BHR",
-                                    "imageId": 1132993
+                                    "teamId": 4018,
+                                    "teamName": "Eldoret Tigers",
+                                    "teamSName": "ET",
+                                    "imageId": 1136245
                                 },
                                 "team2": {
-                                    "teamId": 3753,
-                                    "teamName": "JK Northern Warriors",
-                                    "teamSName": "JKNW",
-                                    "imageId": 1132987
+                                    "teamId": 3963,
+                                    "teamName": "Delhi Royals",
+                                    "teamSName": "DR",
+                                    "imageId": 1136250
                                 },
                                 "venueInfo": {
-                                    "ground": "Acharya Stadium",
-                                    "city": "Bengaluru",
-                                    "country": "India",
-                                    "timezone": "+05:30"
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
                                 }
                             },
                             {
-                                "matchId": 178663,
-                                "seriesId": 13593,
-                                "matchDesc": "27th Match, Group B",
+                                "matchId": 179534,
+                                "seriesId": 13607,
+                                "matchDesc": "9th Match",
                                 "matchFormat": "T20",
-                                "startDate": "1796211000000",
-                                "endDate": "1796255999000",
+                                "startDate": "1796641200000",
+                                "endDate": "1796687999000",
                                 "team1": {
-                                    "teamId": 3693,
-                                    "teamName": "Andhra Warriors",
-                                    "teamSName": "ANDW",
-                                    "imageId": 1132994
+                                    "teamId": 3974,
+                                    "teamName": "Punjab Titans",
+                                    "teamSName": "PT",
+                                    "imageId": 1136249
                                 },
                                 "team2": {
-                                    "teamId": 3743,
-                                    "teamName": "Haryana Phoenix",
-                                    "teamSName": "HYP",
-                                    "imageId": 1132988
+                                    "teamId": 4029,
+                                    "teamName": "Haryana Warriors",
+                                    "teamSName": "HW",
+                                    "imageId": 1136244
                                 },
                                 "venueInfo": {
-                                    "ground": "Acharya Stadium",
-                                    "city": "Bengaluru",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
-                            },
-                            {
-                                "matchId": 178671,
-                                "seriesId": 13593,
-                                "matchDesc": "28th Match, Group B",
-                                "matchFormat": "T20",
-                                "startDate": "1796218200000",
-                                "endDate": "1796255999000",
-                                "team1": {
-                                    "teamId": 3763,
-                                    "teamName": "Chandigarh Royal Strikers",
-                                    "teamSName": "CRS",
-                                    "imageId": 1132986
-                                },
-                                "team2": {
-                                    "teamId": 3713,
-                                    "teamName": "UP Kings",
-                                    "teamSName": "UPK",
-                                    "imageId": 1134294
-                                },
-                                "venueInfo": {
-                                    "ground": "Acharya Stadium",
-                                    "city": "Bengaluru",
-                                    "country": "India",
-                                    "timezone": "+05:30"
-                                }
-                            },
-                            {
-                                "matchId": 178680,
-                                "seriesId": 13593,
-                                "matchDesc": "29th Match, Super 16 (B1 V B3)",
-                                "matchFormat": "T20",
-                                "startDate": "1796225400000",
-                                "endDate": "1796255999000",
-                                "team1": {
-                                    "teamId": 106,
-                                    "teamName": "TBC",
-                                    "teamSName": "TBC",
-                                    "imageId": 172198
-                                },
-                                "team2": {
-                                    "teamId": 106,
-                                    "teamName": "TBC",
-                                    "teamSName": "TBC",
-                                    "imageId": 172198
-                                },
-                                "venueInfo": {
-                                    "ground": "Acharya Stadium",
-                                    "city": "Bengaluru",
-                                    "country": "India",
-                                    "timezone": "+05:30"
+                                    "ground": "Gymkhana Club Ground",
+                                    "city": "Nairobi",
+                                    "country": "Kenya",
+                                    "timezone": "+03:00"
                                 }
                             }
                         ],
-                        "seriesId": 13593,
+                        "seriesId": 13607,
                         "seriesCategory": "Domestic"
+                    },
+                    {
+                        "seriesName": "International League T20 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 175400,
+                                "seriesId": 12037,
+                                "matchDesc": "22nd Match",
+                                "matchFormat": "T20",
+                                "startDate": "1796653800000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 1319,
+                                    "teamName": "Gulf Giants",
+                                    "teamSName": "GG",
+                                    "imageId": 825009
+                                },
+                                "team2": {
+                                    "teamId": 1307,
+                                    "teamName": "MI Emirates",
+                                    "teamSName": "MIE",
+                                    "imageId": 824995
+                                },
+                                "venueInfo": {
+                                    "ground": "Zayed Cricket Stadium",
+                                    "city": "Abu Dhabi",
+                                    "country": "United Arab Emirates",
+                                    "timezone": "+04:00"
+                                },
+                                "isLiveStreamEnabled": true
+                            }
+                        ],
+                        "seriesId": 12037,
+                        "seriesCategory": "League",
+                        "isLiveStreamEnabled": true
                     }
                 ],
-                "longDate": "1796169600000"
+                "longDate": "1796601600000"
             },
-            "category_type": "domestic"
+            "category_type": "league"
         },
         {
             "scheduleAdWrapper": {
@@ -1074,32 +1217,6 @@
                     {
                         "seriesName": "Sheffield Shield 2026-27",
                         "matchInfo": [
-                            {
-                                "matchId": 166713,
-                                "seriesId": 12717,
-                                "matchDesc": "17th Match, Day 1",
-                                "matchFormat": "TEST",
-                                "startDate": "1796254200000",
-                                "endDate": "1796601599000",
-                                "team1": {
-                                    "teamId": 52,
-                                    "teamName": "Victoria",
-                                    "teamSName": "VIC",
-                                    "imageId": 172153
-                                },
-                                "team2": {
-                                    "teamId": 164,
-                                    "teamName": "Queensland",
-                                    "teamSName": "QL",
-                                    "imageId": 172233
-                                },
-                                "venueInfo": {
-                                    "ground": "Melbourne Cricket Ground",
-                                    "city": "Melbourne",
-                                    "country": "Australia",
-                                    "timezone": "+11:00"
-                                }
-                            },
                             {
                                 "matchId": 166703,
                                 "seriesId": 12717,
@@ -1122,6 +1239,32 @@
                                 "venueInfo": {
                                     "ground": "Sydney Cricket Ground",
                                     "city": "Sydney",
+                                    "country": "Australia",
+                                    "timezone": "+11:00"
+                                }
+                            },
+                            {
+                                "matchId": 166713,
+                                "seriesId": 12717,
+                                "matchDesc": "17th Match, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796254200000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 52,
+                                    "teamName": "Victoria",
+                                    "teamSName": "VIC",
+                                    "imageId": 172153
+                                },
+                                "team2": {
+                                    "teamId": 164,
+                                    "teamName": "Queensland",
+                                    "teamSName": "QL",
+                                    "imageId": 172233
+                                },
+                                "venueInfo": {
+                                    "ground": "Melbourne Cricket Ground",
+                                    "city": "Melbourne",
                                     "country": "Australia",
                                     "timezone": "+11:00"
                                 }
@@ -1160,32 +1303,6 @@
                     {
                         "seriesName": "CSA Four-Day Series Division One 2026-27",
                         "matchInfo": [
-                            {
-                                "matchId": 171850,
-                                "seriesId": 13140,
-                                "matchDesc": "18th Match, Day 1",
-                                "matchFormat": "TEST",
-                                "startDate": "1796284800000",
-                                "endDate": "1796601599000",
-                                "team1": {
-                                    "teamId": 281,
-                                    "teamName": "Knights",
-                                    "teamSName": "KNG",
-                                    "imageId": 172331
-                                },
-                                "team2": {
-                                    "teamId": 155,
-                                    "teamName": "Warriors",
-                                    "teamSName": "WAR",
-                                    "imageId": 172222
-                                },
-                                "venueInfo": {
-                                    "ground": "Mangaung Oval",
-                                    "city": "Bloemfontein",
-                                    "country": "South Africa",
-                                    "timezone": "+02:00"
-                                }
-                            },
                             {
                                 "matchId": 171840,
                                 "seriesId": 13140,
@@ -1237,6 +1354,32 @@
                                     "country": "South Africa",
                                     "timezone": "+02:00"
                                 }
+                            },
+                            {
+                                "matchId": 171850,
+                                "seriesId": 13140,
+                                "matchDesc": "18th Match, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796284800000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 281,
+                                    "teamName": "Knights",
+                                    "teamSName": "KNG",
+                                    "imageId": 172331
+                                },
+                                "team2": {
+                                    "teamId": 155,
+                                    "teamName": "Warriors",
+                                    "teamSName": "WAR",
+                                    "imageId": 172222
+                                },
+                                "venueInfo": {
+                                    "ground": "Mangaung Oval",
+                                    "city": "Bloemfontein",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                }
                             }
                         ],
                         "seriesId": 13140,
@@ -1254,16 +1397,16 @@
                                 "startDate": "1796290200000",
                                 "endDate": "1796342399000",
                                 "team1": {
-                                    "teamId": 106,
-                                    "teamName": "TBC",
-                                    "teamSName": "TBC",
-                                    "imageId": 172198
+                                    "teamId": 3693,
+                                    "teamName": "Andhra Warriors",
+                                    "teamSName": "ANDW",
+                                    "imageId": 1132994
                                 },
                                 "team2": {
-                                    "teamId": 106,
-                                    "teamName": "TBC",
-                                    "teamSName": "TBC",
-                                    "imageId": 172198
+                                    "teamId": 3763,
+                                    "teamName": "Chandigarh Royal Strikers",
+                                    "teamSName": "CRS",
+                                    "imageId": 1132986
                                 },
                                 "venueInfo": {
                                     "ground": "Acharya Stadium",
@@ -1353,44 +1496,25 @@
                         ],
                         "seriesId": 13593,
                         "seriesCategory": "Domestic"
-                    },
-                    {
-                        "seriesName": "Super 90 League 2026",
-                        "matchInfo": [
-                            {
-                                "matchId": 179479,
-                                "seriesId": 13607,
-                                "matchDesc": "1st Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796295600000",
-                                "endDate": "1796342399000",
-                                "team1": {
-                                    "teamId": 3974,
-                                    "teamName": "Punjab Titans",
-                                    "teamSName": "PT",
-                                    "imageId": 1136249
-                                },
-                                "team2": {
-                                    "teamId": 3963,
-                                    "teamName": "Delhi Royals",
-                                    "teamSName": "DR",
-                                    "imageId": 1136250
-                                },
-                                "venueInfo": {
-                                    "ground": "Gymkhana Club Ground",
-                                    "city": "Nairobi",
-                                    "country": "Kenya",
-                                    "timezone": "+03:00"
-                                }
-                            }
-                        ],
-                        "seriesId": 13607,
-                        "seriesCategory": "Domestic"
                     }
                 ],
                 "longDate": "1796256000000"
             },
             "category_type": "domestic"
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
         },
         {
             "scheduleAdWrapper": {
@@ -1566,65 +1690,6 @@
                         ],
                         "seriesId": 13140,
                         "seriesHomeCountry": 11,
-                        "seriesCategory": "Domestic"
-                    },
-                    {
-                        "seriesName": "Super 90 League 2026",
-                        "matchInfo": [
-                            {
-                                "matchId": 179487,
-                                "seriesId": 13607,
-                                "matchDesc": "2nd Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796371200000",
-                                "endDate": "1796428799000",
-                                "team1": {
-                                    "teamId": 3996,
-                                    "teamName": "Nairobi Lions",
-                                    "teamSName": "NL",
-                                    "imageId": 1136247
-                                },
-                                "team2": {
-                                    "teamId": 4007,
-                                    "teamName": "London Giants",
-                                    "teamSName": "LG",
-                                    "imageId": 1136246
-                                },
-                                "venueInfo": {
-                                    "ground": "Gymkhana Club Ground",
-                                    "city": "Nairobi",
-                                    "country": "Kenya",
-                                    "timezone": "+03:00"
-                                }
-                            },
-                            {
-                                "matchId": 179498,
-                                "seriesId": 13607,
-                                "matchDesc": "3rd Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796382000000",
-                                "endDate": "1796428799000",
-                                "team1": {
-                                    "teamId": 4029,
-                                    "teamName": "Haryana Warriors",
-                                    "teamSName": "HW",
-                                    "imageId": 1136244
-                                },
-                                "team2": {
-                                    "teamId": 3963,
-                                    "teamName": "Delhi Royals",
-                                    "teamSName": "DR",
-                                    "imageId": 1136250
-                                },
-                                "venueInfo": {
-                                    "ground": "Gymkhana Club Ground",
-                                    "city": "Nairobi",
-                                    "country": "Kenya",
-                                    "timezone": "+03:00"
-                                }
-                            }
-                        ],
-                        "seriesId": 13607,
                         "seriesCategory": "Domestic"
                     },
                     {
@@ -1870,6 +1935,32 @@
                         "seriesName": "CSA Four-Day Series Division One 2026-27",
                         "matchInfo": [
                             {
+                                "matchId": 171850,
+                                "seriesId": 13140,
+                                "matchDesc": "18th Match, Day 3",
+                                "matchFormat": "TEST",
+                                "startDate": "1796457600000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 281,
+                                    "teamName": "Knights",
+                                    "teamSName": "KNG",
+                                    "imageId": 172331
+                                },
+                                "team2": {
+                                    "teamId": 155,
+                                    "teamName": "Warriors",
+                                    "teamSName": "WAR",
+                                    "imageId": 172222
+                                },
+                                "venueInfo": {
+                                    "ground": "Mangaung Oval",
+                                    "city": "Bloemfontein",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                }
+                            },
+                            {
                                 "matchId": 171840,
                                 "seriesId": 13140,
                                 "matchDesc": "17th Match, Day 3",
@@ -1920,95 +2011,10 @@
                                     "country": "South Africa",
                                     "timezone": "+02:00"
                                 }
-                            },
-                            {
-                                "matchId": 171850,
-                                "seriesId": 13140,
-                                "matchDesc": "18th Match, Day 3",
-                                "matchFormat": "TEST",
-                                "startDate": "1796457600000",
-                                "endDate": "1796601599000",
-                                "team1": {
-                                    "teamId": 281,
-                                    "teamName": "Knights",
-                                    "teamSName": "KNG",
-                                    "imageId": 172331
-                                },
-                                "team2": {
-                                    "teamId": 155,
-                                    "teamName": "Warriors",
-                                    "teamSName": "WAR",
-                                    "imageId": 172222
-                                },
-                                "venueInfo": {
-                                    "ground": "Mangaung Oval",
-                                    "city": "Bloemfontein",
-                                    "country": "South Africa",
-                                    "timezone": "+02:00"
-                                }
                             }
                         ],
                         "seriesId": 13140,
                         "seriesHomeCountry": 11,
-                        "seriesCategory": "Domestic"
-                    },
-                    {
-                        "seriesName": "Super 90 League 2026",
-                        "matchInfo": [
-                            {
-                                "matchId": 179501,
-                                "seriesId": 13607,
-                                "matchDesc": "4th Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796457600000",
-                                "endDate": "1796515199000",
-                                "team1": {
-                                    "teamId": 4007,
-                                    "teamName": "London Giants",
-                                    "teamSName": "LG",
-                                    "imageId": 1136246
-                                },
-                                "team2": {
-                                    "teamId": 4018,
-                                    "teamName": "Eldoret Tigers",
-                                    "teamSName": "ET",
-                                    "imageId": 1136245
-                                },
-                                "venueInfo": {
-                                    "ground": "Gymkhana Club Ground",
-                                    "city": "Nairobi",
-                                    "country": "Kenya",
-                                    "timezone": "+03:00"
-                                }
-                            },
-                            {
-                                "matchId": 179510,
-                                "seriesId": 13607,
-                                "matchDesc": "5th Match",
-                                "matchFormat": "T20",
-                                "startDate": "1796468400000",
-                                "endDate": "1796515199000",
-                                "team1": {
-                                    "teamId": 3985,
-                                    "teamName": "Meru Thunders",
-                                    "teamSName": "MT",
-                                    "imageId": 1136248
-                                },
-                                "team2": {
-                                    "teamId": 3974,
-                                    "teamName": "Punjab Titans",
-                                    "teamSName": "PT",
-                                    "imageId": 1136249
-                                },
-                                "venueInfo": {
-                                    "ground": "Gymkhana Club Ground",
-                                    "city": "Nairobi",
-                                    "country": "Kenya",
-                                    "timezone": "+03:00"
-                                }
-                            }
-                        ],
-                        "seriesId": 13607,
                         "seriesCategory": "Domestic"
                     },
                     {
@@ -2129,59 +2135,534 @@
         },
         {
             "scheduleAdWrapper": {
-                "date": "TUE, DEC 01 2026",
+                "date": "SUN, DEC 06 2026",
                 "matchScheduleList": [
                     {
-                        "seriesName": "England Women U19 tour of India 2026",
+                        "seriesName": "Sheffield Shield 2026-27",
                         "matchInfo": [
                             {
-                                "matchId": 155815,
-                                "seriesId": 12232,
-                                "matchDesc": "3rd unofficial T20I",
-                                "matchFormat": "T20",
-                                "startDate": "1796128200000",
-                                "endDate": "1796169599000",
+                                "matchId": 166703,
+                                "seriesId": 12717,
+                                "matchDesc": "16th Match, Day 4",
+                                "matchFormat": "TEST",
+                                "startDate": "1796513400000",
+                                "endDate": "1796601599000",
                                 "team1": {
-                                    "teamId": 1356,
-                                    "teamName": "India Women U19",
-                                    "teamSName": "INDWU19",
-                                    "imageId": 776185
+                                    "teamId": 104,
+                                    "teamName": "New South Wales",
+                                    "teamSName": "NSW",
+                                    "imageId": 172196
                                 },
                                 "team2": {
-                                    "teamId": 1398,
-                                    "teamName": "England Women U19",
-                                    "teamSName": "ENGWU19",
-                                    "imageId": 776249
+                                    "teamId": 87,
+                                    "teamName": "Western Australia",
+                                    "teamSName": "WA",
+                                    "imageId": 172180
                                 },
                                 "venueInfo": {
-                                    "ground": "CB Patel International Cricket Stadium",
-                                    "city": "Surat",
+                                    "ground": "Sydney Cricket Ground",
+                                    "city": "Sydney",
+                                    "country": "Australia",
+                                    "timezone": "+11:00"
+                                }
+                            },
+                            {
+                                "matchId": 166713,
+                                "seriesId": 12717,
+                                "matchDesc": "17th Match, Day 4",
+                                "matchFormat": "TEST",
+                                "startDate": "1796513400000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 52,
+                                    "teamName": "Victoria",
+                                    "teamSName": "VIC",
+                                    "imageId": 172153
+                                },
+                                "team2": {
+                                    "teamId": 164,
+                                    "teamName": "Queensland",
+                                    "teamSName": "QL",
+                                    "imageId": 172233
+                                },
+                                "venueInfo": {
+                                    "ground": "Melbourne Cricket Ground",
+                                    "city": "Melbourne",
+                                    "country": "Australia",
+                                    "timezone": "+11:00"
+                                }
+                            },
+                            {
+                                "matchId": 166720,
+                                "seriesId": 12717,
+                                "matchDesc": "18th Match, Day 4",
+                                "matchFormat": "TEST",
+                                "startDate": "1796515200000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 158,
+                                    "teamName": "South Australia",
+                                    "teamSName": "SAUS",
+                                    "imageId": 172225
+                                },
+                                "team2": {
+                                    "teamId": 166,
+                                    "teamName": "Tasmania",
+                                    "teamSName": "TAS",
+                                    "imageId": 172235
+                                },
+                                "venueInfo": {
+                                    "ground": "Adelaide Oval",
+                                    "city": "Adelaide",
+                                    "country": "Australia",
+                                    "timezone": "+10:30"
+                                }
+                            }
+                        ],
+                        "seriesId": 12717,
+                        "seriesHomeCountry": 4,
+                        "seriesCategory": "Domestic"
+                    },
+                    {
+                        "seriesName": "CSA Four-Day Series Division One 2026-27",
+                        "matchInfo": [
+                            {
+                                "matchId": 171840,
+                                "seriesId": 13140,
+                                "matchDesc": "17th Match, Day 4",
+                                "matchFormat": "TEST",
+                                "startDate": "1796544000000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 90,
+                                    "teamName": "Dolphins",
+                                    "teamSName": "DOL",
+                                    "imageId": 172183
+                                },
+                                "team2": {
+                                    "teamId": 1759,
+                                    "teamName": "Boland",
+                                    "teamSName": "BOL",
+                                    "imageId": 349610
+                                },
+                                "venueInfo": {
+                                    "ground": "Kingsmead",
+                                    "city": "Durban",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                }
+                            },
+                            {
+                                "matchId": 171851,
+                                "seriesId": 13140,
+                                "matchDesc": "19th Match, Day 4",
+                                "matchFormat": "TEST",
+                                "startDate": "1796544000000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 89,
+                                    "teamName": "Titans",
+                                    "teamSName": "TIT",
+                                    "imageId": 172182
+                                },
+                                "team2": {
+                                    "teamId": 157,
+                                    "teamName": "Lions",
+                                    "teamSName": "LIONS",
+                                    "imageId": 172224
+                                },
+                                "venueInfo": {
+                                    "ground": "SuperSport Park",
+                                    "city": "Centurion",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                }
+                            },
+                            {
+                                "matchId": 171850,
+                                "seriesId": 13140,
+                                "matchDesc": "18th Match, Day 4",
+                                "matchFormat": "TEST",
+                                "startDate": "1796544000000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 281,
+                                    "teamName": "Knights",
+                                    "teamSName": "KNG",
+                                    "imageId": 172331
+                                },
+                                "team2": {
+                                    "teamId": 155,
+                                    "teamName": "Warriors",
+                                    "teamSName": "WAR",
+                                    "imageId": 172222
+                                },
+                                "venueInfo": {
+                                    "ground": "Mangaung Oval",
+                                    "city": "Bloemfontein",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13140,
+                        "seriesHomeCountry": 11,
+                        "seriesCategory": "Domestic"
+                    },
+                    {
+                        "seriesName": "England Lions tour of South Africa, 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 178133,
+                                "seriesId": 13441,
+                                "matchDesc": "3rd Unofficial ODI",
+                                "matchFormat": "ODI",
+                                "startDate": "1796544000000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 268,
+                                    "teamName": "South Africa A",
+                                    "teamSName": "RSAA",
+                                    "imageId": 776296
+                                },
+                                "team2": {
+                                    "teamId": 42,
+                                    "teamName": "England Lions",
+                                    "teamSName": "ENGA",
+                                    "imageId": 776239
+                                },
+                                "venueInfo": {
+                                    "ground": "Boland Park",
+                                    "city": "Paarl",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13441,
+                        "seriesCategory": "Domestic"
+                    },
+                    {
+                        "seriesName": "Indian Softball Cricket League 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 178771,
+                                "seriesId": 13593,
+                                "matchDesc": "42nd Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796549400000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 3823,
+                                    "teamName": "Delhi Dare Strikers",
+                                    "teamSName": "DDS",
+                                    "imageId": 1133002
+                                },
+                                "team2": {
+                                    "teamId": 3807,
+                                    "teamName": "Himachal Titans",
+                                    "teamSName": "HCT",
+                                    "imageId": 1133000
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            },
+                            {
+                                "matchId": 178773,
+                                "seriesId": 13593,
+                                "matchDesc": "43rd Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796556600000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 3813,
+                                    "teamName": "Chola Kings Tamilnadu",
+                                    "teamSName": "CKT",
+                                    "imageId": 1133001
+                                },
+                                "team2": {
+                                    "teamId": 3780,
+                                    "teamName": "OD Kalinga Knights",
+                                    "teamSName": "ODK",
+                                    "imageId": 1132996
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            },
+                            {
+                                "matchId": 178783,
+                                "seriesId": 13593,
+                                "matchDesc": "44th Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796563800000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 3823,
+                                    "teamName": "Delhi Dare Strikers",
+                                    "teamSName": "DDS",
+                                    "imageId": 1133002
+                                },
+                                "team2": {
+                                    "teamId": 3793,
+                                    "teamName": "Assam Rhinos",
+                                    "teamSName": "ASR",
+                                    "imageId": 1134300
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            },
+                            {
+                                "matchId": 178793,
+                                "seriesId": 13593,
+                                "matchDesc": "45th Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796571000000",
+                                "endDate": "1796601599000",
+                                "team1": {
+                                    "teamId": 3807,
+                                    "teamName": "Himachal Titans",
+                                    "teamSName": "HCT",
+                                    "imageId": 1133000
+                                },
+                                "team2": {
+                                    "teamId": 3773,
+                                    "teamName": "WB Maa Dugga Warriors",
+                                    "teamSName": "WBMW",
+                                    "imageId": 1132995
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
                                     "country": "India",
                                     "timezone": "+05:30"
                                 }
                             }
                         ],
-                        "seriesId": 12232,
-                        "seriesCategory": "Women"
+                        "seriesId": 13593,
+                        "seriesCategory": "Domestic"
                     }
                 ],
-                "longDate": "1796083200000"
+                "longDate": "1796515200000"
             },
-            "category_type": "women"
+            "category_type": "domestic"
         },
         {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
-        },
-        {
-            "adDetail": {
-                "name": "native_news_index_random_1",
-                "layout": "native_large",
-                "position": 1
-            }
+            "scheduleAdWrapper": {
+                "date": "MON, DEC 07 2026",
+                "matchScheduleList": [
+                    {
+                        "seriesName": "Plunket Shield 2026-27",
+                        "matchInfo": [
+                            {
+                                "matchId": 171351,
+                                "seriesId": 13097,
+                                "matchDesc": "7th Match, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796592600000",
+                                "endDate": "1796947199000",
+                                "team1": {
+                                    "teamId": 186,
+                                    "teamName": "Auckland",
+                                    "teamSName": "AKL",
+                                    "imageId": 172246
+                                },
+                                "team2": {
+                                    "teamId": 314,
+                                    "teamName": "Wellington",
+                                    "teamSName": "WEL",
+                                    "imageId": 172364
+                                },
+                                "venueInfo": {
+                                    "ground": "Eden Park Outer Oval",
+                                    "city": "Auckland",
+                                    "country": "New Zealand",
+                                    "timezone": "+13:00"
+                                }
+                            },
+                            {
+                                "matchId": 171360,
+                                "seriesId": 13097,
+                                "matchDesc": "9th Match, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796592600000",
+                                "endDate": "1796947199000",
+                                "team1": {
+                                    "teamId": 313,
+                                    "teamName": "Central Districts",
+                                    "teamSName": "CD",
+                                    "imageId": 172363
+                                },
+                                "team2": {
+                                    "teamId": 105,
+                                    "teamName": "Otago",
+                                    "teamSName": "OTG",
+                                    "imageId": 172197
+                                },
+                                "venueInfo": {
+                                    "ground": "McLean Park",
+                                    "city": "Napier",
+                                    "country": "New Zealand",
+                                    "timezone": "+13:00"
+                                }
+                            },
+                            {
+                                "matchId": 171357,
+                                "seriesId": 13097,
+                                "matchDesc": "8th Match, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796592600000",
+                                "endDate": "1796947199000",
+                                "team1": {
+                                    "teamId": 294,
+                                    "teamName": "Northern Districts",
+                                    "teamSName": "ND",
+                                    "imageId": 172343
+                                },
+                                "team2": {
+                                    "teamId": 312,
+                                    "teamName": "Canterbury",
+                                    "teamSName": "CNTBRY",
+                                    "imageId": 172362
+                                },
+                                "venueInfo": {
+                                    "ground": "Seddon Park",
+                                    "city": "Hamilton",
+                                    "country": "New Zealand",
+                                    "timezone": "+13:00"
+                                }
+                            }
+                        ],
+                        "seriesId": 13097,
+                        "seriesHomeCountry": 13,
+                        "seriesCategory": "Domestic"
+                    },
+                    {
+                        "seriesName": "Indian Softball Cricket League 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 178801,
+                                "seriesId": 13593,
+                                "matchDesc": "46th Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796635800000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 3783,
+                                    "teamName": "Gujarat Gladiators",
+                                    "teamSName": "GG",
+                                    "imageId": 1132997
+                                },
+                                "team2": {
+                                    "teamId": 3800,
+                                    "teamName": "UP Purvanchal",
+                                    "teamSName": "UPP",
+                                    "imageId": 1134297
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            },
+                            {
+                                "matchId": 178811,
+                                "seriesId": 13593,
+                                "matchDesc": "47th Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796643000000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 3823,
+                                    "teamName": "Delhi Dare Strikers",
+                                    "teamSName": "DDS",
+                                    "imageId": 1133002
+                                },
+                                "team2": {
+                                    "teamId": 3780,
+                                    "teamName": "OD Kalinga Knights",
+                                    "teamSName": "ODK",
+                                    "imageId": 1132996
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            },
+                            {
+                                "matchId": 178821,
+                                "seriesId": 13593,
+                                "matchDesc": "48th Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796650200000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 3807,
+                                    "teamName": "Himachal Titans",
+                                    "teamSName": "HCT",
+                                    "imageId": 1133000
+                                },
+                                "team2": {
+                                    "teamId": 3793,
+                                    "teamName": "Assam Rhinos",
+                                    "teamSName": "ASR",
+                                    "imageId": 1134300
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            },
+                            {
+                                "matchId": 178823,
+                                "seriesId": 13593,
+                                "matchDesc": "49th Match, Group C",
+                                "matchFormat": "T20",
+                                "startDate": "1796657400000",
+                                "endDate": "1796687999000",
+                                "team1": {
+                                    "teamId": 3783,
+                                    "teamName": "Gujarat Gladiators",
+                                    "teamSName": "GG",
+                                    "imageId": 1132997
+                                },
+                                "team2": {
+                                    "teamId": 3813,
+                                    "teamName": "Chola Kings Tamilnadu",
+                                    "teamSName": "CKT",
+                                    "imageId": 1133001
+                                },
+                                "venueInfo": {
+                                    "ground": "Acharya Stadium",
+                                    "city": "Bengaluru",
+                                    "country": "India",
+                                    "timezone": "+05:30"
+                                }
+                            }
+                        ],
+                        "seriesId": 13593,
+                        "seriesCategory": "Domestic"
+                    }
+                ],
+                "longDate": "1796601600000"
+            },
+            "category_type": "domestic"
         },
         {
             "scheduleAdWrapper": {
@@ -2293,6 +2774,20 @@
                 "longDate": "1796256000000"
             },
             "category_type": "women"
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
+        },
+        {
+            "adDetail": {
+                "name": "native_news_index_random_1",
+                "layout": "native_large",
+                "position": 1
+            }
         },
         {
             "scheduleAdWrapper": {
@@ -2492,6 +2987,41 @@
                         ],
                         "seriesId": 13603,
                         "seriesCategory": "Women"
+                    },
+                    {
+                        "seriesName": "India Women tour of South Africa, 2026",
+                        "matchInfo": [
+                            {
+                                "matchId": 169743,
+                                "seriesId": 11784,
+                                "matchDesc": "One-off Test, Day 1",
+                                "matchFormat": "TEST",
+                                "startDate": "1796803200000",
+                                "endDate": "1797119999000",
+                                "team1": {
+                                    "teamId": 260,
+                                    "teamName": "South Africa Women",
+                                    "teamSName": "RSAW",
+                                    "imageId": 776293
+                                },
+                                "team2": {
+                                    "teamId": 97,
+                                    "teamName": "India Women",
+                                    "teamSName": "INDW",
+                                    "imageId": 776182
+                                },
+                                "venueInfo": {
+                                    "ground": "St George's Park",
+                                    "city": "Gqeberha",
+                                    "country": "South Africa",
+                                    "timezone": "+02:00"
+                                },
+                                "isLiveStreamEnabled": true
+                            }
+                        ],
+                        "seriesId": 11784,
+                        "seriesCategory": "Women",
+                        "isLiveStreamEnabled": true
                     }
                 ],
                 "longDate": "1796774400000"
